@@ -1,6 +1,8 @@
 
 import banner from "../assets/Myassets/Images/bannerpng.png"
 import Navbar from "../components/Navbar"
+import Product from "./Product"
+
 
 const Home = () => {
   return (<>
@@ -13,12 +15,14 @@ const Home = () => {
         </div>
     </section>
     <section>
-      <div>
-        <div>
-
-        </div>
         <div>
           <Navbar/>
+        </div>
+    </section>
+    <section className="bg-[#F4F6F2]">
+      <div>
+        <div>
+          <img src="" alt="" />
         </div>
       </div>
     </section>
