@@ -1,5 +1,6 @@
 
 import banner from "../assets/Myassets/Images/bannerpng.png"
+import Navbar from "../components/Navbar"
 
 const Home = () => {
   return (<>
@@ -10,6 +11,16 @@ const Home = () => {
                 <img src={banner} alt="banner" />
             </div>
         </div>
+    </section>
+    <section>
+      <div>
+        <div>
+
+        </div>
+        <div>
+          <Navbar/>
+        </div>
+      </div>
     </section>
 
   </>
