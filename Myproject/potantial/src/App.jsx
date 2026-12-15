@@ -6,6 +6,7 @@ import Contact from "./pages/Contact"
 import About from "./pages/About"
 import Cart from "./pages/Cart"
 import Profile from "./pages/Profile"
+import Productcata from "./pages/Productcata"
 const App = () => {
   return (
     <>
@@ -19,6 +20,7 @@ const App = () => {
             <Route path="/Contact" element={<Contact/>}/>
             <Route path="/Cart" element={<Cart/>}/>
             <Route path="/Profie" element={<Profile/>}/>
+            <Route path="/product/:id" element={<Productcata />} />
           </Routes>
         </div>
     </div>
