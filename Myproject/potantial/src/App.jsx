@@ -6,7 +6,9 @@ import Contact from "./pages/Contact"
 import About from "./pages/About"
 import Cart from "./pages/Cart"
 import Profile from "./pages/Profile"
-import Productcata from "./pages/Productcata"
+import Catalogue from "./components/Catalogue"
+
+
 const App = () => {
   return (
     <>
@@ -20,7 +22,8 @@ const App = () => {
             <Route path="/Contact" element={<Contact/>}/>
             <Route path="/Cart" element={<Cart/>}/>
             <Route path="/Profie" element={<Profile/>}/>
-            <Route path="/product/:id" element={<Productcata />} />
+            <Route path="/catalogue" element={<Catalogue/>}/>
+            
           </Routes>
         </div>
     </div>

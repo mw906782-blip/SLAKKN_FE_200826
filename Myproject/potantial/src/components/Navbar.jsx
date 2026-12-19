@@ -19,7 +19,7 @@ const Navbar = () => {
       : "after:w-0 hover:after:w-full"
   }`;
   return (<>
-    <div className="bg-[#080B08] p-1 text-[#FFFFFF] flex justify-between items-center border-y-2 border-[#8BEA20]">
+    <div className="sticky top-0 z-50 bg-[#080B08] p-1 text-white flex justify-between items-center border-y-2 border-[#8BEA20]">
       <div className="w-50">
           <img src={logo} alt="logo" />
       </div>
