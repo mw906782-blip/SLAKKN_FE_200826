@@ -3,6 +3,7 @@ import { ChevronRight, Send } from "lucide-react";
 import new1 from "../assets/Myassets/Images/new1.png";
 import new2 from "../assets/Myassets/Images/new2.png";
 import new3 from "../assets/Myassets/Images/new3.png";
+import jog from "../assets/Myassets/Images/Newa.png"
 import banner from "../assets/Myassets/Images/bannerpng.png";
 import Catalogue from "../components/Catalogue";
 import Navbar from "../components/Navbar";
@@ -118,7 +119,7 @@ const Home = () => {
           <section>
             <div className="flex justify-around items-center gap-10 p-10">
               <div>
-                <img src={new2} alt="image" className="w-160 rounded-3xl" />
+                <img src={jog} alt="image" className="w-160 rounded-3xl" />
               </div>
               <div className="flex flex-col max-w-2xl">
                 <h2 className="text-2xl font-semibold mb-7">
