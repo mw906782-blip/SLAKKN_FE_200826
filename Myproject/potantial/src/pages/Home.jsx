@@ -11,6 +11,7 @@ import Navbar from "../components/Navbar";
 const Home = () => {
   return (
     <>
+    <Navbar />
       <section className="bg-[#F4F6F2] ">
         <section>
           <div className="bg-black flex flex-col gap-1 justify-center items-center">
@@ -19,7 +20,6 @@ const Home = () => {
             </div>
           </div>
         </section>
-        <Navbar />
         <section>
           <div>
             <Catalogue />
